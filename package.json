@@ -1,0 +1,17 @@
+{
+  "name": "android-ast-callgraph-generator",
+  "version": "0.1.0",
+  "description": "Generate AI-friendly JSON summaries and call graphs from Kotlin/Java Android source files.",
+  "type": "module",
+  "bin": {
+    "ast-callgraph": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node ./src/cli.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
